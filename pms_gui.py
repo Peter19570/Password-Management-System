@@ -1,4 +1,4 @@
-# PROJECT THREE - PASSWORD MANAGEMENT SYSTEM (GUI VERSION)
+# PROJECT THREE - PASSWORD MANAGEMENT SYSTEM (GUI VERSION WITH TKINTER)
 
 from tkinter import *
 import sqlite3 as sq
@@ -282,3 +282,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
